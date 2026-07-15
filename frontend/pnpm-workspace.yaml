@@ -1,0 +1,5 @@
+# approve-builds 대화형 프롬프트를 피하기 위해 빌드 허용을 여기에 고정한다.
+# (빈 Enter 를 치면 빌드 스크립트가 false 로 고정되는 함정 회피 — AGENTS.md 참조)
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
